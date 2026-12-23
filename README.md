@@ -1,7 +1,14 @@
 <div align="center">
-  <p><img width="250" src="assets/mobile-ss1.png?raw=true"/></p>
+  <p><img width="250" src="assets/mobile-ss1.png?raw=true" alt="Notify Abroad Android app home screen"/></p>
   <h1>Notify Abroad</h1>
   <p>a simple app that lets you forward your text messages and/or call logs to your telegram chat.</p>
+  <p>
+    <a href="https://github.com/rajkumaar23/notify-abroad/releases/latest"><img src="https://img.shields.io/github/v/release/rajkumaar23/notify-abroad?label=latest%20APK&color=blue" alt="Latest APK release"/></a>
+    <img src="https://img.shields.io/badge/Tagged%20release-APK%20automation-brightgreen" alt="Tagged release automation" />
+    <img src="https://img.shields.io/badge/Android-5.0%2B-3DDC84?logo=android&logoColor=black" alt="Requires Android 5.0 or newer"/>
+    <img src="https://img.shields.io/badge/Notifications-Telegram-2CA5E0?logo=telegram&logoColor=white" alt="Uses Telegram notifications"/>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green.svg" alt="MIT license"/></a>
+  </p>
 </div>
 
 ## Download
